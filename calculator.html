@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  </head>
+
+  <body>
+    <p>Caculator</p>
+      <div class="calculator-wrapper">
+        <input type="text" placeholder="0" id="calculate" readonly>
+          <div class="one-line-buttons">
+            <button class="clear" onclick="clearDisplay()">clr</button>
+            <button class="delete" onclick="deleteLast()">DEL</button>
+            <button class="each-button" onclick="appendToDisplay('%')">%</button>
+            <button class="each-button" onclick="appendToDisplay('/')">/</button>
+          </div>
+          <div class="one-line-buttons">
+            <button class="each-button" onclick="appendToDisplay('7')">7</button>
+            <button class="each-button" onclick="appendToDisplay('8')">8</button>
+            <button class="each-button" onclick="appendToDisplay('9')">9</button>
+            <button class="each-button" onclick="appendToDisplay('*')">*</button>
+          </div>
+          <div class="one-line-buttons">
+            <button class="each-button" onclick="appendToDisplay('4')">4</button>
+            <button class="each-button" onclick="appendToDisplay('5')">5</button>
+            <button class="each-button" onclick="appendToDisplay('6')">6</button>
+            <button class="each-button" onclick="appendToDisplay('-')">-</button>
+          </div>
+          <div class="one-line-buttons">
+            <button class="each-button" onclick="appendToDisplay('1')">1</button>
+            <button class="each-button" onclick="appendToDisplay('2')">2</button>
+            <button class="each-button" onclick="appendToDisplay('3')">3</button>
+            <button class="each-button" onclick="appendToDisplay('+')">+</button>
+          </div>
+          <div class="one-line-buttons">
+            <button class="each-button" onclick="appendToDisplay('.')">.</button>
+            <button class="each-button" onclick="appendToDisplay('0')">0</button>
+            <button class="equal-sign" onclick="calculate()">=</button>
+          </div>
+      </div>
+      
+    <script src="calculator.js"></script>
+    
+  </body>
+</html>
